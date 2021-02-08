@@ -1,1 +1,3 @@
-위키 에디터를 테스트하는 중입니다.
+에리엔진 위키는 아래 문서를 이용해주세요.
+
+[https://eriengine.izure.org/wiki/](https://eriengine.izure.org/wiki/)
